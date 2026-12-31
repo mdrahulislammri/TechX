@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 96" fill="none">
+  <defs>
+    <linearGradient id="stWordGrad" x1="8" y1="10" x2="344" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+  </defs>
+  <!-- Top: Big angular stencil STUDIO in website brand Blue → Indigo gradient -->
+  <g fill="url(#stWordGrad)">
+    <path d="M12 10 H64 L54 21 H26 L20 27 H48 L60 39 V44 L48 56 H8 L18 45 H44 L48 41 V38 H20 L8 26 V14 Z"/>
+    <path d="M66 10 H122 L112 21 H100 V54 L89 44 V21 H76 Z"/>
+    <path d="M68 25 L82 39 L68 39 Z"/>
+    <path d="M128 10 H140 V43 L144 47 H164 L168 43 V10 H180 V45 L169 56 H139 L128 45 Z"/>
+    <path d="M192 10 H228 L242 24 V42 L228 56 H192 V45 H223 L230 38 V28 L223 21 H204 V41 H192 Z"/>
+    <path d="M254 10 H268 L266 56 H252 Z"/>
+    <path d="M294 10 H330 L344 24 V42 L330 56 H294 L280 42 V24 Z M299 21 L292 28 V38 L299 45 H325 L332 38 V28 L325 21 Z"/>
+  </g>
+  <text x="181" y="86" text-anchor="end" fill="#64748B" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="0.16em">POWERED BY</text>
+  <!-- Bottom right: original pure black TechX sub-mark -->
+  <g transform="translate(190.8, 63) scale(0.5914)" fill="#0B0F19">
+    <path d="M2 6 H52 L44 16 H33 V50 L23 40 V16 H11 Z"/>
+    <path d="M4 20 L17 33 L4 33 Z"/>
+    <path d="M56 6 H98 L91 15 H68 V24 H87 L81 32 H68 V41 H91 L98 50 H56 Z"/>
+    <path d="M114 6 H150 L143 15 H121 L115 21 V35 L121 41 H143 L150 50 H114 L103 39 V17 Z"/>
+    <path d="M156 6 H167 V24 H188 V6 H199 V50 H188 V32 H167 V50 H156 Z"/>
+    <path d="M206 6 H219 L232 23 L245 6 H258 L238 28 L259 50 H246 L232 33 L218 50 H205 L226 28 Z"/>
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="favGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+  </defs>
+  <!-- Crisp rounded square matching Studio brand gradient (readable on light & dark browser tabs) -->
+  <rect width="64" height="64" rx="14" fill="url(#favGrad)"/>
+  <!-- Sharp angular stencil S matching STUDIO wordmark -->
+  <path d="M16 14 H52 L45 22 H25 L21 26 H41 L50 35 V40 L40 50 H12 L19 42 H37 L40 39 V37 H21 L12 28 V18 Z" fill="#FFFFFF"/>
+</svg>
